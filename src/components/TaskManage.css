@@ -1,0 +1,40 @@
+/* TaskManager.css */
+
+body {
+  margin: 0;
+  background: #f4f4f4;
+  font-family: Arial, sans-serif;
+}
+
+.task-card {
+  background: white;
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.task-card h2 {
+  margin-top: 0;
+}
+
+.task-card ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.task-card li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+/* Completed task style */
+.completed span {
+  text-decoration: line-through;
+  color: green;
+  font-weight: bold;
+}
